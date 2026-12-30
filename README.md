@@ -12,8 +12,18 @@
 | 首页 | 加入房间 | 房间内 |
 | :---: | :---: | :---: |
 | <img src="screenshots/home.jpg" width="240" alt="首页" /> | <img src="screenshots/join-room.jpg" width="240" alt="加入房间" /> | <img src="screenshots/room.jpg" width="240" alt="房间内" /> |
+
 | 茶水设置 | 我的 | 管理后台 |
+| :---: | :---: | :---: |
 | <img src="screenshots/tea-setting.jpg" width="240" alt="茶水设置" /> | <img src="screenshots/profile.jpg" width="240" alt="我的" /> | <img src="screenshots/admin.jpg" width="240" alt="管理后台" /> |
+
+### 体验演示小程序
+
+微信扫码体验小程序（仅供功能演示，数据为测试数据）：
+
+<p align="center">
+  <img src="screenshots/demo-qr.jpg" width="220" alt="体验演示小程序二维码" />
+</p>
 
 ---
 
